@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+}
+.cmn-btn {
+  background-color: #1d4ed8;
+  outline: none;
+  border: none;
+  height: 40px;
+  padding: 0px 40px;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+}
+/* -------  nav bar ---------  */
+nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  margin: 30px 80px;
+  padding: 0px 30px;
+  align-items: center;
+}
+nav ul {
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li {
+  list-style: none;
+  font-size: 18px;
+}
+nav ul li a {
+  text-decoration: none;
+  color: #575757;
+}
+
+/* ----  banner section ---- */
+.banner{
+    background:
+      linear-gradient(to right, rgba(0, 0, 0, 1), rgba(0, 0, 0, 0)),
+      url("./assets/banner.jpg");
+    background-repeat: no-repeat;
+    height: 90vh;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 50px;
+    text-align: center;   
+}
+.banner-content{
+    display: grid;
+    gap: 30px;
+    margin: 136px auto 0;
+    width: 50%;
+}
+.banner-content h1{
+    font-size: 70px;
+}
+.banner-content p{
+    font-size: 22px;
+}
+.banner-btn{
+    margin-top: 278px;
+    font-size: medium;
+
+}
