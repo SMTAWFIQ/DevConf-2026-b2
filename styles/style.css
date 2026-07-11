@@ -49,6 +49,7 @@ nav ul li a {
   color: white;
   padding: 50px;
   text-align: center;
+  
 }
 .banner-content {
   display: grid;
@@ -57,12 +58,15 @@ nav ul li a {
   width: 75%;
 }
 .banner-content h1 {
-  font-size: 78px;
+  font-size: 65px;
 }
 .banner-content p {
-  font-size: 25px;
+  font-size: 20px;
+
+
 }
 .banner-btn {
+  height: 50px;
   margin-top: 150px;
   font-size: medium;
   cursor: pointer;
@@ -101,6 +105,12 @@ nav ul li a {
 }
 .card-text h3 {
   margin-bottom: 10px;
+}
+.card-text p{
+  color: #575757 ;
+}
+.card-text h5, .card-text p{
+  font-size: 12px
 }
 
 /* Secure Your Spot section */
@@ -198,4 +208,93 @@ hr {
 }
 .cmn-price-card ul li {
   color: #575757;
+}
+/* ------------------------------
+   Conference Schedule Section by chatGPT
+--------------------------------*/
+
+.schedule-section {
+  text-align: center;
+  padding: 5rem 9rem;
+}
+
+.schedule-section h2 {
+  font-size: 35px;
+}
+
+.schedule-description {
+  font-size: 14px;
+  color: #575757;
+  margin-top: 10px;
+  margin-bottom: 40px;
+}
+
+/* Schedule cards container */
+
+.schedule-cards-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+
+  margin-bottom: 40px;
+}
+
+/* Individual schedule card */
+
+.schedule-card {
+  background-color: #f6f8fc;
+
+  border: 1px solid #e8e9eb;
+
+  border-radius: 10px;
+
+  padding: 30px;
+
+  text-align: left;
+}
+
+.schedule-card h3 {
+  color: #2563eb;
+
+  margin-bottom: 10px;
+}
+
+.schedule-date {
+  color: #888888;
+
+  font-size: 14px;
+
+  margin-bottom: 20px;
+}
+
+.schedule-card ul {
+  padding-left: 20px;
+}
+
+.schedule-card li {
+  margin-bottom: 18px;
+
+  color: #575757;
+}
+
+.schedule-card li::marker {
+  color: #2563eb;
+}
+
+.schedule-card strong {
+  color: black;
+}
+
+/* footer section  */
+footer{
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  padding: 40px;
+  background-color: #0D1B2A;
+  color: #888888;
+}
+.footer-left{
+  display: flex;
+  gap: 15px;
 }
