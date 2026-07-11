@@ -224,7 +224,7 @@ Third Prompt:
 Fourth prompt:
 ---------------------------------------------------------
 
-Why Conference Schedule, why not a form section?
+Why Conference Schedule is relevant? why not a signup form/FAQ section?
 
 Fifth prompt:
 ---------------------------------------------------------

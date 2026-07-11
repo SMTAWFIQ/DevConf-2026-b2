@@ -49,7 +49,6 @@ nav ul li a {
   color: white;
   padding: 50px;
   text-align: center;
-  
 }
 .banner-content {
   display: grid;
@@ -62,8 +61,6 @@ nav ul li a {
 }
 .banner-content p {
   font-size: 20px;
-
-
 }
 .banner-btn {
   height: 50px;
@@ -106,11 +103,12 @@ nav ul li a {
 .card-text h3 {
   margin-bottom: 10px;
 }
-.card-text p{
-  color: #575757 ;
+.card-text p {
+  color: #575757;
 }
-.card-text h5, .card-text p{
-  font-size: 12px
+.card-text h5,
+.card-text p {
+  font-size: 12px;
 }
 
 /* Secure Your Spot section */
@@ -286,15 +284,30 @@ hr {
 }
 
 /* footer section  */
-footer{
+footer {
+  background-color: #0d1b2a;
+  padding: 20px;
+}
+.footer-logo-section {
   display: flex;
   justify-content: space-between;
-  font-size: 12px;
-  padding: 40px;
-  background-color: #0D1B2A;
-  color: #888888;
+  padding: 0 30px;
 }
-.footer-left{
-  display: flex;
-  gap: 15px;
+.footer-right img {
+  width: 80px;
+}
+
+.footer-left a {
+  color: #f6f8fc;
+}
+.divider {
+  height: 0.1px;
+  background-color: #575757;
+  border: none;
+  margin: 5px;
+}
+.copyright-msg {
+  text-align: center;
+  font-size: xx-small;
+  color: #888888;
 }
